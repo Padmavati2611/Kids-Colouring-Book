@@ -1,0 +1,58 @@
+.about-hero {
+  background: linear-gradient(180deg, #E6DEFF 0%, #F7F2FF 35%, #F6FBFF 100%);
+  padding: 48px 0 36px; text-align: center;
+}
+.about-hero .pill { margin-bottom: 14px; }
+.about-title {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(2.2rem, 5.5vw, 3.6rem);
+  color: #2F2A4A; margin-bottom: 12px;
+}
+.about-lead { color: var(--ink-soft); font-size: 1.08rem; max-width: 680px; margin: 0 auto; line-height: 1.8; }
+
+.about-layout { padding: 30px 0 60px; max-width: 1100px; }
+.about-section { margin-bottom: 48px; }
+.about-section h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 2rem; color: #2F2A4A; margin-bottom: 22px;
+}
+
+.steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.step-card {
+  background: #fff; border-radius: 22px; padding: 28px 22px;
+  border: 1px solid #EDEBFF; box-shadow: var(--shadow-soft);
+}
+.step-num {
+  width: 44px; height: 44px; border-radius: 14px;
+  background: linear-gradient(135deg, #E8D4F0, #F5D9E5);
+  color: #2F6FDB; font-weight: 800; font-size: 1.2rem;
+  display: flex; align-items: center; justify-content: center; margin-bottom: 16px;
+}
+.step-card h3 { color: var(--ink); margin-bottom: 8px; font-size: 1.1rem; }
+.step-card p { color: var(--ink-soft); font-size: 0.94rem; line-height: 1.75; margin: 0; }
+
+.how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.how-card {
+  background: #fff; border-radius: 22px; padding: 26px;
+  border: 1px solid #EDEBFF; box-shadow: var(--shadow-soft);
+}
+.how-icon { font-size: 2rem; margin-bottom: 12px; }
+.how-card h3 { color: var(--ink); margin-bottom: 8px; font-size: 1.1rem; }
+.how-card p { color: var(--ink-soft); font-size: 0.94rem; line-height: 1.75; margin: 0; }
+
+.about-split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.about-split-card {
+  background: #FFFDF5; border-radius: 22px; padding: 28px;
+  border: 1px solid #EFE6F2;
+}
+.about-split-card h3 { color: var(--ink); margin-bottom: 10px; font-size: 1.15rem; }
+.about-split-card p { color: var(--ink-soft); line-height: 1.8; margin: 0; }
+
+.about-note {
+  background: #FFFBEF; border-radius: 24px; padding: 32px;
+  border: 1px solid #EFE6F2;
+}
+.about-note p { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.9; margin: 0; max-width: 900px; }
+
+@media (max-width: 1000px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } .how-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .steps-grid, .how-grid, .about-split { grid-template-columns: 1fr; } }

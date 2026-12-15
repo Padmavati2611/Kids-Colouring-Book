@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#FFFFFF"/>
+<g fill="none" stroke="#2C2C2C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="400" cy="580" rx="220" ry="60"/>
+<rect x="180" y="420" width="440" height="160" rx="0"/>
+<ellipse cx="400" cy="420" rx="220" ry="60"/>
+<rect x="240" y="300" width="320" height="120" rx="0"/>
+<ellipse cx="400" cy="300" rx="160" ry="50"/>
+<ellipse cx="400" cy="580" rx="220" ry="60"/>
+<rect x="290" y="220" width="20" height="80" rx="5"/>
+<path d="M 300 220 Q 285 190 300 170 Q 315 190 300 220"/>
+<rect x="390" y="220" width="20" height="80" rx="5"/>
+<path d="M 400 220 Q 385 190 400 170 Q 415 190 400 220"/>
+<rect x="490" y="220" width="20" height="80" rx="5"/>
+<path d="M 500 220 Q 485 190 500 170 Q 515 190 500 220"/>
+<circle cx="250" cy="500" r="15"/>
+<circle cx="350" cy="490" r="15"/>
+<circle cx="450" cy="480" r="15"/>
+<circle cx="550" cy="470" r="15"/>
+<polygon points="150.0,130.0 155.3,142.7 169.0,143.8 158.6,152.8 161.8,166.2 150.0,159.0 138.2,166.2 141.4,152.8 131.0,143.8 144.7,142.7"/>
+<polygon points="650.0,132.0 654.7,143.5 667.1,144.4 657.6,152.5 660.6,164.6 650.0,158.0 639.4,164.6 642.4,152.5 632.9,144.4 645.3,143.5"/>
+</g>
+</svg>

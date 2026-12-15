@@ -1,0 +1,1 @@
+const fs=require('fs');fs.mkdirSync('public/illustrations/references',{recursive:true});const W=(n,c)=>fs.writeFileSync('public/illustrations/'+n+'.svg',c);const R=(n,c)=>fs.writeFileSync('public/illustrations/references/'+n+'.svg',c);module.exports={W,R};

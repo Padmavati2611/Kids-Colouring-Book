@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#FFFDFB"/>
+<g stroke="none">
+<ellipse cx="200" cy="220" rx="60" ry="72" fill="#F8BBD0"/>
+<ellipse cx="350" cy="160" rx="55" ry="66" fill="#B3E5FC"/>
+<ellipse cx="500" cy="200" rx="60" ry="72" fill="#FFF59D"/>
+<ellipse cx="620" cy="260" rx="50" ry="60" fill="#C5E1A5"/>
+<circle cx="400" cy="450" r="120" fill="#D7CCC8"/>
+<ellipse cx="400" cy="600" rx="110" ry="100" fill="#D7CCC8"/>
+</g>
+<g fill="none" stroke="#2C2C2C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="200" cy="220" rx="60" ry="72"/>
+<path d="M 200 292 L 194 301 L 206 301 Z"/>
+<path d="M 200 301 Q 210 328 195 352"/>
+<path d="M 182 196 Q 191 178 200 175"/>
+<ellipse cx="350" cy="160" rx="55" ry="66"/>
+<path d="M 350 226 L 344.5 234.25 L 355.5 234.25 Z"/>
+<path d="M 350 234.25 Q 360 259 345 281"/>
+<path d="M 333.5 138 Q 341.75 121.5 350 118.75"/>
+<ellipse cx="500" cy="200" rx="60" ry="72"/>
+<path d="M 500 272 L 494 281 L 506 281 Z"/>
+<path d="M 500 281 Q 510 308 495 332"/>
+<path d="M 482 176 Q 491 158 500 155"/>
+<ellipse cx="620" cy="260" rx="50" ry="60"/>
+<path d="M 620 320 L 615 327.5 L 625 327.5 Z"/>
+<path d="M 620 327.5 Q 630 350 615 370"/>
+<path d="M 605 240 Q 612.5 225 620 222.5"/>
+<circle cx="400" cy="450" r="120"/>
+<circle cx="310" cy="360" r="50"/>
+<circle cx="490" cy="360" r="50"/>
+<circle cx="310" cy="360" r="30"/>
+<circle cx="490" cy="360" r="30"/>
+<circle cx="372" cy="440" r="7.000000000000001"/>
+<circle cx="428" cy="440" r="7.000000000000001"/>
+<circle cx="374" cy="438" r="2.5"/>
+<circle cx="430" cy="438" r="2.5"/>
+<path d="M 388 468 Q 400 482 412 468"/>
+<circle cx="358" cy="455" r="7.000000000000001"/>
+<circle cx="442" cy="455" r="7.000000000000001"/>
+<ellipse cx="400" cy="600" rx="110" ry="100"/>
+<path d="M 400 602.25 C 400 586.5 382.5 576 382.5 588.25 C 382.5 598.75 393 607.5 400 618 C 407 607.5 417.5 598.75 417.5 588.25 C 417.5 576 400 586.5 400 602.25 Z"/>
+<path d="M 310 560 Q 260 600 260 660"/>
+<path d="M 490 560 Q 540 600 540 660"/>
+<line x1="400" y1="280" x2="400" y2="350"/>
+</g>
+</svg>

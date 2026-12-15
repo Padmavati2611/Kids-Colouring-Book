@@ -1,0 +1,779 @@
+[
+  {
+    "id": "animal-01",
+    "name": "Bunny with a Carrot",
+    "category": "animals",
+    "file": "/illustrations/animal-01.svg",
+    "reference": "/illustrations/references/animal-01.svg"
+  },
+  {
+    "id": "animal-02",
+    "name": "Sleepy Kitten",
+    "category": "animals",
+    "file": "/illustrations/animal-02.svg",
+    "reference": "/illustrations/references/animal-02.svg"
+  },
+  {
+    "id": "animal-03",
+    "name": "Playful Puppy",
+    "category": "animals",
+    "file": "/illustrations/animal-03.svg",
+    "reference": "/illustrations/references/animal-03.svg"
+  },
+  {
+    "id": "animal-04",
+    "name": "Baby Elephant",
+    "category": "animals",
+    "file": "/illustrations/animal-04.svg",
+    "reference": "/illustrations/references/animal-04.svg"
+  },
+  {
+    "id": "animal-05",
+    "name": "Tall Giraffe",
+    "category": "animals",
+    "file": "/illustrations/animal-05.svg",
+    "reference": "/illustrations/references/animal-05.svg"
+  },
+  {
+    "id": "animal-06",
+    "name": "Happy Lion",
+    "category": "animals",
+    "file": "/illustrations/animal-06.svg",
+    "reference": "/illustrations/references/animal-06.svg"
+  },
+  {
+    "id": "animal-07",
+    "name": "Cheeky Monkey",
+    "category": "animals",
+    "file": "/illustrations/animal-07.svg",
+    "reference": "/illustrations/references/animal-07.svg"
+  },
+  {
+    "id": "animal-08",
+    "name": "Cuddly Teddy Bear",
+    "category": "animals",
+    "file": "/illustrations/animal-08.svg",
+    "reference": "/illustrations/references/animal-08.svg"
+  },
+  {
+    "id": "animal-09",
+    "name": "Friendly Fox",
+    "category": "animals",
+    "file": "/illustrations/animal-09.svg",
+    "reference": "/illustrations/references/animal-09.svg"
+  },
+  {
+    "id": "animal-10",
+    "name": "Panda with Bamboo",
+    "category": "animals",
+    "file": "/illustrations/animal-10.svg",
+    "reference": "/illustrations/references/animal-10.svg"
+  },
+  {
+    "id": "animal-11",
+    "name": "Smiling Frog",
+    "category": "animals",
+    "file": "/illustrations/animal-11.svg",
+    "reference": "/illustrations/references/animal-11.svg"
+  },
+  {
+    "id": "animal-12",
+    "name": "Koala on a Branch",
+    "category": "animals",
+    "file": "/illustrations/animal-12.svg",
+    "reference": "/illustrations/references/animal-12.svg"
+  },
+  {
+    "id": "animal-13",
+    "name": "Happy Piglet",
+    "category": "animals",
+    "file": "/illustrations/animal-13.svg",
+    "reference": "/illustrations/references/animal-13.svg"
+  },
+  {
+    "id": "animal-14",
+    "name": "Fluffy Sheep",
+    "category": "animals",
+    "file": "/illustrations/animal-14.svg",
+    "reference": "/illustrations/references/animal-14.svg"
+  },
+  {
+    "id": "animal-15",
+    "name": "Little Pony",
+    "category": "animals",
+    "file": "/illustrations/animal-15.svg",
+    "reference": "/illustrations/references/animal-15.svg"
+  },
+  {
+    "id": "animal-16",
+    "name": "Cute Duckling",
+    "category": "animals",
+    "file": "/illustrations/animal-16.svg",
+    "reference": "/illustrations/references/animal-16.svg"
+  },
+  {
+    "id": "animal-17",
+    "name": "Wise Little Owl",
+    "category": "animals",
+    "file": "/illustrations/animal-17.svg",
+    "reference": "/illustrations/references/animal-17.svg"
+  },
+  {
+    "id": "animal-18",
+    "name": "Tiny Mouse",
+    "category": "animals",
+    "file": "/illustrations/animal-18.svg",
+    "reference": "/illustrations/references/animal-18.svg"
+  },
+  {
+    "id": "animal-19",
+    "name": "Happy Turtle",
+    "category": "animals",
+    "file": "/illustrations/animal-19.svg",
+    "reference": "/illustrations/references/animal-19.svg"
+  },
+  {
+    "id": "animal-20",
+    "name": "Cute Hedgehog",
+    "category": "animals",
+    "file": "/illustrations/animal-20.svg",
+    "reference": "/illustrations/references/animal-20.svg"
+  },
+  {
+    "id": "fruit-01",
+    "name": "Happy Apple",
+    "category": "fruits",
+    "file": "/illustrations/fruit-01.svg",
+    "reference": "/illustrations/references/fruit-01.svg"
+  },
+  {
+    "id": "fruit-02",
+    "name": "Sweet Strawberry",
+    "category": "fruits",
+    "file": "/illustrations/fruit-02.svg",
+    "reference": "/illustrations/references/fruit-02.svg"
+  },
+  {
+    "id": "fruit-03",
+    "name": "Sunny Orange",
+    "category": "fruits",
+    "file": "/illustrations/fruit-03.svg",
+    "reference": "/illustrations/references/fruit-03.svg"
+  },
+  {
+    "id": "fruit-04",
+    "name": "Bunch of Grapes",
+    "category": "fruits",
+    "file": "/illustrations/fruit-04.svg",
+    "reference": "/illustrations/references/fruit-04.svg"
+  },
+  {
+    "id": "fruit-05",
+    "name": "Smiling Banana",
+    "category": "fruits",
+    "file": "/illustrations/fruit-05.svg",
+    "reference": "/illustrations/references/fruit-05.svg"
+  },
+  {
+    "id": "fruit-06",
+    "name": "Juicy Watermelon",
+    "category": "fruits",
+    "file": "/illustrations/fruit-06.svg",
+    "reference": "/illustrations/references/fruit-06.svg"
+  },
+  {
+    "id": "fruit-07",
+    "name": "Tropical Pineapple",
+    "category": "fruits",
+    "file": "/illustrations/fruit-07.svg",
+    "reference": "/illustrations/references/fruit-07.svg"
+  },
+  {
+    "id": "fruit-08",
+    "name": "Crunchy Carrot",
+    "category": "fruits",
+    "file": "/illustrations/fruit-08.svg",
+    "reference": "/illustrations/references/fruit-08.svg"
+  },
+  {
+    "id": "fruit-09",
+    "name": "Happy Pear",
+    "category": "fruits",
+    "file": "/illustrations/fruit-09.svg",
+    "reference": "/illustrations/references/fruit-09.svg"
+  },
+  {
+    "id": "fruit-10",
+    "name": "Garden Mushroom",
+    "category": "fruits",
+    "file": "/illustrations/fruit-10.svg",
+    "reference": "/illustrations/references/fruit-10.svg"
+  },
+  {
+    "id": "nature-01",
+    "name": "Flower Garden",
+    "category": "nature",
+    "file": "/illustrations/nature-01.svg",
+    "reference": "/illustrations/references/nature-01.svg"
+  },
+  {
+    "id": "nature-02",
+    "name": "Big Tree with Swing",
+    "category": "nature",
+    "file": "/illustrations/nature-02.svg",
+    "reference": "/illustrations/references/nature-02.svg"
+  },
+  {
+    "id": "nature-03",
+    "name": "Rainbow and Clouds",
+    "category": "nature",
+    "file": "/illustrations/nature-03.svg",
+    "reference": "/illustrations/references/nature-03.svg"
+  },
+  {
+    "id": "nature-04",
+    "name": "Cute Cactus",
+    "category": "nature",
+    "file": "/illustrations/nature-04.svg",
+    "reference": "/illustrations/references/nature-04.svg"
+  },
+  {
+    "id": "nature-05",
+    "name": "Butterfly Garden",
+    "category": "nature",
+    "file": "/illustrations/nature-05.svg",
+    "reference": "/illustrations/references/nature-05.svg"
+  },
+  {
+    "id": "nature-06",
+    "name": "Mushroom House",
+    "category": "nature",
+    "file": "/illustrations/nature-06.svg",
+    "reference": "/illustrations/references/nature-06.svg"
+  },
+  {
+    "id": "nature-07",
+    "name": "Happy Sunflower",
+    "category": "nature",
+    "file": "/illustrations/nature-07.svg",
+    "reference": "/illustrations/references/nature-07.svg"
+  },
+  {
+    "id": "nature-08",
+    "name": "Ladybug on a Leaf",
+    "category": "nature",
+    "file": "/illustrations/nature-08.svg",
+    "reference": "/illustrations/references/nature-08.svg"
+  },
+  {
+    "id": "nature-09",
+    "name": "Snail in the Garden",
+    "category": "nature",
+    "file": "/illustrations/nature-09.svg",
+    "reference": "/illustrations/references/nature-09.svg"
+  },
+  {
+    "id": "nature-10",
+    "name": "Tulip Bouquet",
+    "category": "nature",
+    "file": "/illustrations/nature-10.svg",
+    "reference": "/illustrations/references/nature-10.svg"
+  },
+  {
+    "id": "fantasy-01",
+    "name": "Magical Unicorn",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-01.svg",
+    "reference": "/illustrations/references/fantasy-01.svg"
+  },
+  {
+    "id": "fantasy-02",
+    "name": "Fairy Princess",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-02.svg",
+    "reference": "/illustrations/references/fantasy-02.svg"
+  },
+  {
+    "id": "fantasy-03",
+    "name": "Magic Castle",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-03.svg",
+    "reference": "/illustrations/references/fantasy-03.svg"
+  },
+  {
+    "id": "fantasy-04",
+    "name": "Friendly Dragon",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-04.svg",
+    "reference": "/illustrations/references/fantasy-04.svg"
+  },
+  {
+    "id": "fantasy-05",
+    "name": "Mermaid",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-05.svg",
+    "reference": "/illustrations/references/fantasy-05.svg"
+  },
+  {
+    "id": "fantasy-06",
+    "name": "Magic Wand and Stars",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-06.svg",
+    "reference": "/illustrations/references/fantasy-06.svg"
+  },
+  {
+    "id": "fantasy-07",
+    "name": "Crown and Jewels",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-07.svg",
+    "reference": "/illustrations/references/fantasy-07.svg"
+  },
+  {
+    "id": "fantasy-08",
+    "name": "Fairy Mushroom House",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-08.svg",
+    "reference": "/illustrations/references/fantasy-08.svg"
+  },
+  {
+    "id": "fantasy-09",
+    "name": "Wizard Hat",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-09.svg",
+    "reference": "/illustrations/references/fantasy-09.svg"
+  },
+  {
+    "id": "fantasy-10",
+    "name": "Magic Potion Bottles",
+    "category": "fantasy",
+    "file": "/illustrations/fantasy-10.svg",
+    "reference": "/illustrations/references/fantasy-10.svg"
+  },
+  {
+    "id": "vehicle-01",
+    "name": "Happy Car",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-01.svg",
+    "reference": "/illustrations/references/vehicle-01.svg"
+  },
+  {
+    "id": "vehicle-02",
+    "name": "School Bus",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-02.svg",
+    "reference": "/illustrations/references/vehicle-02.svg"
+  },
+  {
+    "id": "vehicle-03",
+    "name": "Sailing Boat",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-03.svg",
+    "reference": "/illustrations/references/vehicle-03.svg"
+  },
+  {
+    "id": "vehicle-04",
+    "name": "Rocket Ship",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-04.svg",
+    "reference": "/illustrations/references/vehicle-04.svg"
+  },
+  {
+    "id": "vehicle-05",
+    "name": "Airplane",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-05.svg",
+    "reference": "/illustrations/references/vehicle-05.svg"
+  },
+  {
+    "id": "vehicle-06",
+    "name": "Train Engine",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-06.svg",
+    "reference": "/illustrations/references/vehicle-06.svg"
+  },
+  {
+    "id": "vehicle-07",
+    "name": "Fire Truck",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-07.svg",
+    "reference": "/illustrations/references/vehicle-07.svg"
+  },
+  {
+    "id": "vehicle-08",
+    "name": "Police Car",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-08.svg",
+    "reference": "/illustrations/references/vehicle-08.svg"
+  },
+  {
+    "id": "vehicle-09",
+    "name": "Helicopter",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-09.svg",
+    "reference": "/illustrations/references/vehicle-09.svg"
+  },
+  {
+    "id": "vehicle-10",
+    "name": "Hot Air Balloon",
+    "category": "vehicles",
+    "file": "/illustrations/vehicle-10.svg",
+    "reference": "/illustrations/references/vehicle-10.svg"
+  },
+  {
+    "id": "toys-01",
+    "name": "Teddy with Balloons",
+    "category": "toys",
+    "file": "/illustrations/toys-01.svg",
+    "reference": "/illustrations/references/toys-01.svg"
+  },
+  {
+    "id": "toys-02",
+    "name": "Rocking Horse",
+    "category": "toys",
+    "file": "/illustrations/toys-02.svg",
+    "reference": "/illustrations/references/toys-02.svg"
+  },
+  {
+    "id": "toys-03",
+    "name": "Toy Robot",
+    "category": "toys",
+    "file": "/illustrations/toys-03.svg",
+    "reference": "/illustrations/references/toys-03.svg"
+  },
+  {
+    "id": "toys-04",
+    "name": "Building Blocks",
+    "category": "toys",
+    "file": "/illustrations/toys-04.svg",
+    "reference": "/illustrations/references/toys-04.svg"
+  },
+  {
+    "id": "toys-05",
+    "name": "Kite in the Sky",
+    "category": "toys",
+    "file": "/illustrations/toys-05.svg",
+    "reference": "/illustrations/references/toys-05.svg"
+  },
+  {
+    "id": "toys-06",
+    "name": "Toy Drum",
+    "category": "toys",
+    "file": "/illustrations/toys-06.svg",
+    "reference": "/illustrations/references/toys-06.svg"
+  },
+  {
+    "id": "toys-07",
+    "name": "Beach Ball",
+    "category": "toys",
+    "file": "/illustrations/toys-07.svg",
+    "reference": "/illustrations/references/toys-07.svg"
+  },
+  {
+    "id": "toys-08",
+    "name": "Toy Sailboat",
+    "category": "toys",
+    "file": "/illustrations/toys-08.svg",
+    "reference": "/illustrations/references/toys-08.svg"
+  },
+  {
+    "id": "toys-09",
+    "name": "Doll House",
+    "category": "toys",
+    "file": "/illustrations/toys-09.svg",
+    "reference": "/illustrations/references/toys-09.svg"
+  },
+  {
+    "id": "toys-10",
+    "name": "Jump Rope Fun",
+    "category": "toys",
+    "file": "/illustrations/toys-10.svg",
+    "reference": "/illustrations/references/toys-10.svg"
+  },
+  {
+    "id": "sea-01",
+    "name": "Tropical Fish",
+    "category": "sea",
+    "file": "/illustrations/sea-01.svg",
+    "reference": "/illustrations/references/sea-01.svg"
+  },
+  {
+    "id": "sea-02",
+    "name": "Octopus Friend",
+    "category": "sea",
+    "file": "/illustrations/sea-02.svg",
+    "reference": "/illustrations/references/sea-02.svg"
+  },
+  {
+    "id": "sea-03",
+    "name": "Sea Turtle",
+    "category": "sea",
+    "file": "/illustrations/sea-03.svg",
+    "reference": "/illustrations/references/sea-03.svg"
+  },
+  {
+    "id": "sea-04",
+    "name": "Starfish and Shells",
+    "category": "sea",
+    "file": "/illustrations/sea-04.svg",
+    "reference": "/illustrations/references/sea-04.svg"
+  },
+  {
+    "id": "sea-05",
+    "name": "Jellyfish",
+    "category": "sea",
+    "file": "/illustrations/sea-05.svg",
+    "reference": "/illustrations/references/sea-05.svg"
+  },
+  {
+    "id": "sea-06",
+    "name": "Seahorse",
+    "category": "sea",
+    "file": "/illustrations/sea-06.svg",
+    "reference": "/illustrations/references/sea-06.svg"
+  },
+  {
+    "id": "sea-07",
+    "name": "Crab on the Beach",
+    "category": "sea",
+    "file": "/illustrations/sea-07.svg",
+    "reference": "/illustrations/references/sea-07.svg"
+  },
+  {
+    "id": "sea-08",
+    "name": "Dolphin Jumping",
+    "category": "sea",
+    "file": "/illustrations/sea-08.svg",
+    "reference": "/illustrations/references/sea-08.svg"
+  },
+  {
+    "id": "sea-09",
+    "name": "Whale",
+    "category": "sea",
+    "file": "/illustrations/sea-09.svg",
+    "reference": "/illustrations/references/sea-09.svg"
+  },
+  {
+    "id": "sea-10",
+    "name": "Submarine",
+    "category": "sea",
+    "file": "/illustrations/sea-10.svg",
+    "reference": "/illustrations/references/sea-10.svg"
+  },
+  {
+    "id": "bugs-01",
+    "name": "Cute Butterfly",
+    "category": "bugs",
+    "file": "/illustrations/bugs-01.svg",
+    "reference": "/illustrations/references/bugs-01.svg"
+  },
+  {
+    "id": "bugs-02",
+    "name": "Busy Bee",
+    "category": "bugs",
+    "file": "/illustrations/bugs-02.svg",
+    "reference": "/illustrations/references/bugs-02.svg"
+  },
+  {
+    "id": "bugs-03",
+    "name": "Ladybug",
+    "category": "bugs",
+    "file": "/illustrations/bugs-03.svg",
+    "reference": "/illustrations/references/bugs-03.svg"
+  },
+  {
+    "id": "bugs-04",
+    "name": "Cute Caterpillar",
+    "category": "bugs",
+    "file": "/illustrations/bugs-04.svg",
+    "reference": "/illustrations/references/bugs-04.svg"
+  },
+  {
+    "id": "bugs-05",
+    "name": "Little Bird",
+    "category": "bugs",
+    "file": "/illustrations/bugs-05.svg",
+    "reference": "/illustrations/references/bugs-05.svg"
+  },
+  {
+    "id": "bugs-06",
+    "name": "Owl on Branch",
+    "category": "bugs",
+    "file": "/illustrations/bugs-06.svg",
+    "reference": "/illustrations/references/bugs-06.svg"
+  },
+  {
+    "id": "bugs-07",
+    "name": "Parrot",
+    "category": "bugs",
+    "file": "/illustrations/bugs-07.svg",
+    "reference": "/illustrations/references/bugs-07.svg"
+  },
+  {
+    "id": "bugs-08",
+    "name": "Dragonfly",
+    "category": "bugs",
+    "file": "/illustrations/bugs-08.svg",
+    "reference": "/illustrations/references/bugs-08.svg"
+  },
+  {
+    "id": "bugs-09",
+    "name": "Swan",
+    "category": "bugs",
+    "file": "/illustrations/bugs-09.svg",
+    "reference": "/illustrations/references/bugs-09.svg"
+  },
+  {
+    "id": "bugs-10",
+    "name": "Hummingbird and Flower",
+    "category": "bugs",
+    "file": "/illustrations/bugs-10.svg",
+    "reference": "/illustrations/references/bugs-10.svg"
+  },
+  {
+    "id": "food-01",
+    "name": "Cupcake",
+    "category": "food",
+    "file": "/illustrations/food-01.svg",
+    "reference": "/illustrations/references/food-01.svg"
+  },
+  {
+    "id": "food-02",
+    "name": "Ice Cream Cone",
+    "category": "food",
+    "file": "/illustrations/food-02.svg",
+    "reference": "/illustrations/references/food-02.svg"
+  },
+  {
+    "id": "food-03",
+    "name": "Birthday Cake",
+    "category": "food",
+    "file": "/illustrations/food-03.svg",
+    "reference": "/illustrations/references/food-03.svg"
+  },
+  {
+    "id": "food-04",
+    "name": "Donut",
+    "category": "food",
+    "file": "/illustrations/food-04.svg",
+    "reference": "/illustrations/references/food-04.svg"
+  },
+  {
+    "id": "food-05",
+    "name": "Fruit Basket",
+    "category": "food",
+    "file": "/illustrations/food-05.svg",
+    "reference": "/illustrations/references/food-05.svg"
+  },
+  {
+    "id": "space-01",
+    "name": "Astronaut",
+    "category": "space",
+    "file": "/illustrations/space-01.svg",
+    "reference": "/illustrations/references/space-01.svg"
+  },
+  {
+    "id": "space-02",
+    "name": "Planets and Stars",
+    "category": "space",
+    "file": "/illustrations/space-02.svg",
+    "reference": "/illustrations/references/space-02.svg"
+  },
+  {
+    "id": "space-03",
+    "name": "Alien Friend",
+    "category": "space",
+    "file": "/illustrations/space-03.svg",
+    "reference": "/illustrations/references/space-03.svg"
+  },
+  {
+    "id": "space-04",
+    "name": "Treasure Map",
+    "category": "space",
+    "file": "/illustrations/space-04.svg",
+    "reference": "/illustrations/references/space-04.svg"
+  },
+  {
+    "id": "space-05",
+    "name": "Pirate Ship",
+    "category": "space",
+    "file": "/illustrations/space-05.svg",
+    "reference": "/illustrations/references/space-05.svg"
+  },
+  {
+    "id": "nature-11",
+    "name": "Beautiful Roses",
+    "category": "nature",
+    "file": "/illustrations/nature-11.svg",
+    "reference": "/illustrations/references/nature-11.svg"
+  },
+  {
+    "id": "toys-11",
+    "name": "Toy Car",
+    "category": "toys",
+    "file": "/illustrations/toys-11.svg",
+    "reference": "/illustrations/references/toys-11.svg"
+  },
+  {
+    "id": "toys-12",
+    "name": "Toy Train",
+    "category": "toys",
+    "file": "/illustrations/toys-12.svg",
+    "reference": "/illustrations/references/toys-12.svg"
+  },
+  {
+    "id": "toys-13",
+    "name": "Puzzle Pieces",
+    "category": "toys",
+    "file": "/illustrations/toys-13.svg",
+    "reference": "/illustrations/references/toys-13.svg"
+  },
+  {
+    "id": "bugs-11",
+    "name": "Beautiful Peacock",
+    "category": "bugs",
+    "file": "/illustrations/bugs-11.svg",
+    "reference": "/illustrations/references/bugs-11.svg"
+  },
+  {
+    "id": "bugs-12",
+    "name": "Pretty Flamingo",
+    "category": "bugs",
+    "file": "/illustrations/bugs-12.svg",
+    "reference": "/illustrations/references/bugs-12.svg"
+  },
+  {
+    "id": "food-06",
+    "name": "Yummy Pizza",
+    "category": "food",
+    "file": "/illustrations/food-06.svg",
+    "reference": "/illustrations/references/food-06.svg"
+  },
+  {
+    "id": "food-07",
+    "name": "Chocolate Cookies",
+    "category": "food",
+    "file": "/illustrations/food-07.svg",
+    "reference": "/illustrations/references/food-07.svg"
+  },
+  {
+    "id": "food-08",
+    "name": "Sweet Candies",
+    "category": "food",
+    "file": "/illustrations/food-08.svg",
+    "reference": "/illustrations/references/food-08.svg"
+  },
+  {
+    "id": "food-09",
+    "name": "Chocolate Bar",
+    "category": "food",
+    "file": "/illustrations/food-09.svg",
+    "reference": "/illustrations/references/food-09.svg"
+  },
+  {
+    "id": "sea-11",
+    "name": "Coral Reef Scene",
+    "category": "sea",
+    "file": "/illustrations/sea-11.svg",
+    "reference": "/illustrations/references/sea-11.svg"
+  }
+]

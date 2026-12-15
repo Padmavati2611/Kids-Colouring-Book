@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#FFFFFF"/>
+  <g fill="none" stroke="#2C2C2C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 114 132 C 96 132 96 108 117 105 C 117 84 141 78 150 93 C 159 75 186 81 186 105 C 207 105 207 132 189 132 Z"/>
+<path d="M 567 111 C 550.5 111 550.5 89 569.75 86.25 C 569.75 67 591.75 61.5 600 75.25 C 608.25 58.75 633 64.25 633 86.25 C 652.25 86.25 652.25 111 635.75 111 Z"/>
+<polygon points="400.0,35.0 406.5,51.1 423.8,52.3 410.5,63.4 414.7,80.2 400.0,71.0 385.3,80.2 389.5,63.4 376.2,52.3 393.5,51.1"/>
+<rect x="280" y="350" width="240" height="350" rx="0"/>
+<rect x="180" y="420" width="120" height="280" rx="0"/>
+<rect x="500" y="420" width="120" height="280" rx="0"/>
+<path d="M 160 420 L 240 300 L 320 420 Z"/>
+<path d="M 480 420 L 560 300 L 640 420 Z"/>
+<path d="M 260 350 L 400 180 L 540 350 Z"/>
+<rect x="360" y="560" width="80" height="140" rx="40"/>
+<rect x="200" y="480" width="60" height="80" rx="30"/>
+<rect x="540" y="480" width="60" height="80" rx="30"/>
+<rect x="340" y="400" width="40" height="60" rx="20"/>
+<rect x="420" y="400" width="40" height="60" rx="20"/>
+<line x1="240" y1="300" x2="240" y2="260"/>
+<path d="M 240 260 L 280 280 L 240 300"/>
+<line x1="560" y1="300" x2="560" y2="260"/>
+<path d="M 560 260 L 600 280 L 560 300"/>
+<line x1="400" y1="180" x2="400" y2="130"/>
+<path d="M 400 130 L 450 150 L 400 170"/>
+<line x1="60" y1="700" x2="740" y2="700"/>
+  </g>
+</svg>
